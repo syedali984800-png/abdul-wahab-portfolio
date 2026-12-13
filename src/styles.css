@@ -32,6 +32,7 @@
 @theme inline {
   --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Sora", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Fraunces", "Iowan Old Style", Georgia, serif;
   --font-signature: "Mrs Saint Delafield", "Brush Script MT", cursive;
   --color-primary-glow: var(--primary-glow);
   --color-primary-deep: var(--primary-deep);

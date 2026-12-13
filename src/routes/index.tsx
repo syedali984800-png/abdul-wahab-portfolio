@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, Hand, Mail } from "lucide-react";
+import { ArrowRight, Mail } from "lucide-react";
 import { LogoOrbit } from "@/components/logo-orbit";
 import { PortfolioMark } from "@/components/portfolio-mark";
 import { ProjectShowcase } from "@/components/project-showcase";
@@ -44,40 +44,24 @@ function Index() {
         <section className="pb-16 pt-32 sm:pb-24 sm:pt-40">
           <div className="mx-auto flex w-full max-w-6xl flex-col items-center px-5 text-center">
             <p
-              className="animate-rise inline-flex items-center gap-3 font-signature text-[2.9rem] leading-none text-primary sm:text-7xl"
+              className="animate-rise inline-flex items-center gap-3 whitespace-nowrap text-xs font-semibold uppercase tracking-[0.34em] text-primary-deep sm:gap-4 sm:text-sm sm:tracking-[0.42em]"
               style={{ animationDelay: "0.2s" }}
             >
-              <Hand aria-hidden="true" className="size-7 text-primary-deep sm:size-10" />
+              <span aria-hidden="true" className="bg-sky-gradient h-px w-8 sm:w-14" />
               Welcome, I'm
+              <span aria-hidden="true" className="bg-sky-gradient h-px w-8 sm:w-14" />
             </p>
 
             <h1
-              className="animate-rise mt-2 font-display text-[clamp(2.5rem,12.4vw,4.5rem)] font-extrabold leading-[0.98] tracking-[-0.045em] sm:mt-3 sm:text-[5.25rem] lg:text-[6.5rem]"
+              className="animate-rise mt-6 font-serif text-[clamp(3rem,14.5vw,5rem)] font-medium leading-[1.02] tracking-[-0.03em] text-foreground sm:mt-8 sm:text-[5.5rem] lg:text-[7rem]"
               style={{ animationDelay: "0.32s" }}
             >
-              <span className="text-ink-gradient block pb-[0.04em] lg:inline">{profile.signature}</span>{" "}
-              <span className="inline-block whitespace-nowrap pb-[0.06em]">
-                <span className="text-sky-gradient">{profile.firstName}</span>{" "}
-                <span className="text-ink-gradient">{profile.lastName}</span>
+              <span className="block lg:inline">{profile.signature}</span>{" "}
+              <span className="inline-block whitespace-nowrap">
+                <span className="text-sky-gradient pr-[0.06em] italic">{profile.firstName}</span>{" "}
+                {profile.lastName}
               </span>
             </h1>
-
-            <p
-              className="animate-rise mt-6 inline-flex items-center gap-3 whitespace-nowrap text-[0.7rem] font-semibold uppercase tracking-[0.24em] text-primary-deep min-[380px]:text-xs sm:mt-7 sm:gap-4 sm:text-sm sm:tracking-[0.32em]"
-              style={{ animationDelay: "0.44s" }}
-            >
-              <span aria-hidden="true" className="bg-sky-gradient h-px w-8 max-[379px]:hidden sm:w-14" />
-              {profile.role}
-              <span aria-hidden="true" className="bg-sky-gradient h-px w-8 max-[379px]:hidden sm:w-14" />
-            </p>
-
-            <p
-              className="animate-rise mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-xl sm:leading-relaxed"
-              style={{ animationDelay: "0.56s" }}
-            >
-              I design and build fast, clean and modern websites that look great on every screen,
-              with clear design and careful attention to detail.
-            </p>
           </div>
 
           {/* The three newest websites: each picture opens its live site. */}
@@ -97,7 +81,7 @@ function Index() {
                 </span>
                 <span aria-hidden="true" className="bg-sky-gradient h-px w-10 sm:w-16" />
               </p>
-              <h2 className="mt-6 font-display text-4xl font-extrabold leading-[1.1] tracking-tight sm:text-6xl">
+              <h2 className="mt-6 font-serif text-4xl font-medium leading-[1.1] tracking-tight sm:text-6xl">
                 <span className="text-ink-gradient">Curious by nature,</span>{" "}
                 <span className="relative inline-block pb-[0.12em] text-primary">
                   developer
@@ -152,7 +136,7 @@ function Index() {
               </span>
               <span aria-hidden="true" className="bg-sky-gradient h-px w-10 sm:w-16" />
             </p>
-            <h2 className="mt-5 font-display text-5xl font-extrabold leading-none tracking-tight sm:text-7xl">
+            <h2 className="mt-5 font-serif text-5xl font-medium leading-none tracking-tight sm:text-7xl">
               <span className="relative inline-block pb-[0.14em]">
                 <span className="text-ink-gradient">Websites</span>
                 <svg
@@ -206,7 +190,7 @@ function Index() {
           <Reveal className="mx-auto max-w-6xl">
             <div className="shadow-soft relative overflow-hidden rounded-[2rem] border border-border bg-card px-6 py-16 text-center sm:px-12 sm:py-20">
               <div className="relative">
-                <h2 className="font-display text-3xl font-bold tracking-tight sm:text-5xl">
+                <h2 className="font-serif text-3xl font-medium tracking-tight sm:text-5xl">
                   Let's build something together.
                 </h2>
                 <p className="mx-auto mt-4 max-w-xl text-muted-foreground sm:text-lg">
