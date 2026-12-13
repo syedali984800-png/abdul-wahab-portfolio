@@ -16,7 +16,7 @@ export function SiteHeader() {
         <Link
           to="/"
           aria-label={`${profile.signature} ${profile.firstName} ${profile.lastName}, home`}
-          className="rounded-full px-2 py-2 text-[1.6rem] transition-transform duration-300 hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring md:text-3xl"
+          className="rounded-full px-2 py-2 text-[1.35rem] transition-transform duration-300 hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring md:text-[1.6rem]"
         >
           <BrandName />
         </Link>
