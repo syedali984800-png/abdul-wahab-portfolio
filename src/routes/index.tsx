@@ -190,9 +190,9 @@ function Index() {
         </section>
 
         {/* Logo */}
-        <section id="logo" className="scroll-mt-28 px-5 pb-20 sm:pb-28">
+        <section id="logo" className="-mt-10 scroll-mt-28 px-5 pb-20 sm:-mt-14 sm:pb-28">
           <Reveal className="mx-auto flex max-w-3xl flex-col items-center text-center">
-            <h2 aria-label="My Portfolio" className="text-4xl sm:text-6xl">
+            <h2 aria-label="My Portfolio" className="text-3xl sm:text-[2.75rem]">
               <PortfolioMark />
             </h2>
           </Reveal>
