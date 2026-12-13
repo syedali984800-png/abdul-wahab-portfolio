@@ -110,7 +110,7 @@ export function LogoOrbit() {
           alt="Syed Abdul Wahab logo"
           width={640}
           height={640}
-          fetchPriority="high"
+          loading="lazy"
           className="size-[66%] rounded-full object-cover"
         />
       </div>

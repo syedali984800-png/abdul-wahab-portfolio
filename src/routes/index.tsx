@@ -37,15 +37,11 @@ function Index() {
 
       <main>
         {/* Intro */}
-        <section className="relative flex min-h-svh flex-col items-center px-5 pb-20 pt-[4.5rem] sm:pt-24 lg:justify-center lg:pt-44">
+        <section className="relative flex min-h-svh flex-col items-center justify-center px-5 pb-20 pt-28 lg:pt-44">
 
-          <div className="relative mx-auto grid w-full max-w-6xl items-center gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-16">
-            <div className="animate-blur-in" style={{ animationDelay: "0.15s" }}>
-              <LogoOrbit />
-            </div>
-
-            <div className="flex min-w-0 flex-col items-center text-center lg:items-start lg:text-left">
-              <div className="flex w-full max-w-xl flex-col items-center lg:items-start">
+          <div className="relative mx-auto w-full max-w-6xl">
+            <div className="flex min-w-0 flex-col items-center text-center">
+              <div className="flex w-full max-w-xl flex-col items-center">
                   <p
                     className="animate-rise inline-flex items-center gap-3 font-signature text-[2.6rem] leading-none text-primary sm:text-6xl"
                     style={{ animationDelay: "0.7s" }}
@@ -67,7 +63,7 @@ function Index() {
                   >
                     <span aria-hidden="true" className="bg-sky-gradient h-px w-8 max-[379px]:hidden sm:w-12" />
                     {profile.role}
-                    <span aria-hidden="true" className="bg-sky-gradient h-px w-8 max-[379px]:hidden sm:w-12 lg:hidden" />
+                    <span aria-hidden="true" className="bg-sky-gradient h-px w-8 max-[379px]:hidden sm:w-12" />
                   </p>
                   <p
                     className="animate-rise mt-6 text-base leading-relaxed text-muted-foreground sm:text-lg sm:leading-relaxed"
@@ -79,7 +75,7 @@ function Index() {
                   </p>
 
                   <div
-                    className="animate-rise mt-9 flex w-full flex-wrap items-center justify-center gap-x-6 gap-y-5 lg:justify-start"
+                    className="animate-rise mt-9 flex w-full flex-wrap items-center justify-center gap-x-6 gap-y-5"
                     style={{ animationDelay: "1.26s" }}
                   >
                     <div className="flex items-center gap-2 min-[380px]:gap-2.5">
@@ -218,6 +214,22 @@ function Index() {
                 <ArrowRight aria-hidden="true" className="size-5 transition-transform duration-500 ease-out group-hover:translate-x-1" />
               </span>
             </Link>
+          </Reveal>
+        </section>
+
+        {/* Logo */}
+        <section id="logo" className="scroll-mt-28 px-5 pb-20 sm:pb-28">
+          <Reveal className="mx-auto flex max-w-3xl flex-col items-center text-center">
+            <h2 className="flex items-center gap-4 sm:gap-5">
+              <span aria-hidden="true" className="bg-sky-gradient h-px w-10 sm:w-16" />
+              <span className="font-signature text-6xl font-normal leading-none text-primary sm:text-7xl">
+                My Logo
+              </span>
+              <span aria-hidden="true" className="bg-sky-gradient h-px w-10 sm:w-16" />
+            </h2>
+          </Reveal>
+          <Reveal className="mt-10 sm:mt-14">
+            <LogoOrbit />
           </Reveal>
         </section>
 
