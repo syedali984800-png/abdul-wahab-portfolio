@@ -66,7 +66,7 @@ function place(phase: number, seconds: number) {
 }
 
 /** The logo stands still while the contact badges circle it on one ring, clear of the logo and of each other. */
-export function LogoOrbit() {
+export function LogoOrbit({ className = "w-72 sm:w-96 lg:w-[30rem]" }: { className?: string }) {
   const refs = useRef<(HTMLElement | null)[]>([]);
   const paused = useRef(false);
 
@@ -91,7 +91,7 @@ export function LogoOrbit() {
 
   return (
     <div
-      className="@container relative mx-auto aspect-square w-72 sm:w-96 lg:w-[30rem]"
+      className={`@container relative mx-auto aspect-square ${className}`}
       // Keyboard focus only: a clicked badge keeps focus after its link opens, which would leave the ring frozen.
       onFocus={(e) => {
         paused.current = e.target.matches(":focus-visible");

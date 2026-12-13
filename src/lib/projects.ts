@@ -1,11 +1,9 @@
 // The owner's websites, in display order. The first three are the ones featured on the home page.
-import baitUlNoorShot from "@/assets/projects/bait-ul-noor-website.jpg.asset.json";
-import heartsMark from "@/assets/projects/hearts-of-islam-mark.png.asset.json";
-import heartsShot from "@/assets/projects/hearts-of-islam-website.jpg.asset.json";
-import islamicHopeMark from "@/assets/projects/islamic-hope-mark.png.asset.json";
-import islamicHopeShot from "@/assets/projects/islamic-hope-website.jpg.asset.json";
+import euphoriaShot from "@/assets/projects/euphoria-website.jpg.asset.json";
 import loverOfDeenMark from "@/assets/projects/lover-of-deen-mark.png.asset.json";
 import loverOfDeenShot from "@/assets/projects/lover-of-deen-website.jpg.asset.json";
+import noorShot from "@/assets/projects/noor-e-hayat-website.jpg.asset.json";
+import qalbShot from "@/assets/projects/qalb-digital-website.jpg.asset.json";
 import raahMark from "@/assets/projects/raah-e-hidayath-mark.png.asset.json";
 import raahShot from "@/assets/projects/raah-e-hidayath-website.jpg.asset.json";
 import shreeRamaMark from "@/assets/projects/shree-rama-mark.png.asset.json";
@@ -52,27 +50,25 @@ export const projects: Project[] = [
     logo: { src: raahMark.url, width: 240, height: 240 },
   },
   {
-    name: "Islamic World",
+    name: "Euphoria",
+    kind: "Islamic web app",
+    text: "A calm space for a peaceful heart, with prayer times, a digital Mushaf, sadaqah and gentle reminders chosen for how you feel.",
+    url: "https://euphoriabysawaa.netlify.app/",
+    image: euphoriaShot.url,
+  },
+  {
+    name: "Al-Mumin",
     kind: "Islamic knowledge",
-    text: "A space for exploring the teachings, history and wisdom of Islam, with seerah, duas and hadiths.",
-    url: "https://heartsofislam.netlify.app/",
-    image: heartsShot.url,
-    logo: { src: heartsMark.url, width: 600, height: 119 },
+    text: "An elegant archive on family life in Islam: the rights of parents, the bonds of kinship, marriage and raising children.",
+    url: "https://qalbdigital.netlify.app/",
+    image: qalbShot.url,
   },
   {
-    name: "Islamic Hope",
-    kind: "Islamic resources",
-    text: "Articles, resources and a blog on key Islamic topics, with the Quran to read and listen to.",
-    url: "https://islamicwayofdeen.netlify.app/",
-    image: islamicHopeShot.url,
-    logo: { src: islamicHopeMark.url, width: 600, height: 175 },
-  },
-  {
-    name: "Bait ul Noor",
-    kind: "Guide to Islam",
-    text: "A modern guide to Islam: a contemporary resource for exploring its beauty and wisdom.",
-    url: "https://baitulnoor.netlify.app/",
-    image: baitUlNoorShot.url,
+    name: "Noor e Hayat",
+    kind: "Personal Islamic site",
+    text: "The Way of Life: my personal Islamic page with a favourite dua, hadith and quote, and reflections on the beauty of Islam.",
+    url: "https://noorehayat.netlify.app/",
+    image: noorShot.url,
   },
 ];
 

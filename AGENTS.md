@@ -39,6 +39,6 @@ use the editor.
 - Links between the home and About pages carry `viewTransition`; the page fade is the `::view-transition-*(root)` rules in `src/styles.css`, with the header pinned by `site-header-pin`. Why: the owner wants About to open with a transition; hash links stay plain so same-page jumps do not flash.
 - The header and `SiteFooter` are shared by every page; header/CTA links to home sections use `<Link to="/" hash="…">`, not `href="#…"`. Why: anchors must work from the About page too.
 - The owner's websites live in `src/lib/projects.ts` (name, live URL, picture and logo asset pointers); the home `ProjectShowcase` shows the first three and `/projects` lists them all. Why: one list keeps both views in step.
-- Website pictures are frameless (`shot-float`) and placed by the `showcase-*` / `tilt-*` utilities; `ProjectShowcase` only sets `--scroll` while scrolling, and sizes derive from `--shot-w` so phone and desktop share one arrangement. Why: the owner wants unboxed 3D pictures that look the same on every screen and rise on scroll.
+- Website pictures are frameless (`shot-float`) and placed by the `showcase-*` / `tilt-*` utilities; each picture, on the home page and on `/projects`, is a link that opens its live site in a new tab (owner's request); `ProjectShowcase` only sets `--scroll` while scrolling, and sizes derive from `--shot-w` so phone and desktop share one arrangement. Why: the owner wants unboxed 3D pictures that look the same on every screen and rise on scroll.
 - Links to and from `/projects` carry `viewTransition`, like About.
 

@@ -47,15 +47,23 @@ export function ProjectShowcase() {
     <div ref={stage} data-testid="project-showcase" className="showcase-stage relative w-full">
       {shots.map(({ project, place }) =>
         project ? (
-          <img
+          <a
             key={project.name}
-            src={project.image}
-            alt={`${project.name} website`}
-            width={SHOT_WIDTH}
-            height={SHOT_HEIGHT}
-            loading="lazy"
-            className={`shot-float absolute h-auto rounded-lg sm:rounded-2xl ${place}`}
-          />
+            href={project.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`Open ${project.name} live website`}
+            className={`absolute block rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary-deep sm:rounded-2xl ${place}`}
+          >
+            <img
+              src={project.image}
+              alt={`${project.name} website`}
+              width={SHOT_WIDTH}
+              height={SHOT_HEIGHT}
+              loading="lazy"
+              className="shot-float h-auto w-full rounded-lg sm:rounded-2xl"
+            />
+          </a>
         ) : null,
       )}
     </div>

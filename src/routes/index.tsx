@@ -266,11 +266,11 @@ function Index() {
         <section id="logo" className="scroll-mt-28 px-5 pb-20 sm:pb-28">
           <Reveal className="mx-auto flex max-w-3xl flex-col items-center text-center">
             <h2 aria-label={`${profile.signature} ${profile.firstName} ${profile.lastName}`}>
-              <BrandName className="text-[clamp(2.5rem,12vw,3.25rem)] sm:text-7xl" />
+              <BrandName className="text-3xl sm:text-5xl" />
             </h2>
           </Reveal>
-          <Reveal className="mt-10 sm:mt-14">
-            <LogoOrbit />
+          <Reveal className="mt-8 sm:mt-10">
+            <LogoOrbit className="w-60 sm:w-72 lg:w-80" />
           </Reveal>
         </section>
 
