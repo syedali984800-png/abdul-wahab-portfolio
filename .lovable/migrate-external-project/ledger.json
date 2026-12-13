@@ -1,0 +1,30 @@
+[
+  {
+    "capability": "code",
+    "source": "github: khursheedrashedali-cmyk/abdul-wahab-portfolio (same Lovable TanStack template)",
+    "outcome": "pages, components, styles, fonts, favicon, tests and project rules copied verbatim",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "website pictures (6) and website logos (5)",
+    "source": "CDN assets of another Lovable project; bytes not readable from here",
+    "outcome": "retaken from the live websites at the same sizes and uploaded as this project's assets",
+    "status": "recreated",
+    "next_action": "replace with the originals if the owner uploads them"
+  },
+  {
+    "capability": "logo image (src/assets/wahab-logo.png.asset.json)",
+    "source": "CDN asset of another Lovable project; bytes not readable from here",
+    "outcome": "owner uploaded the logo; trimmed to the same framing as the favicon at 640x640 and uploaded as this project's asset",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "schema, records, auth, storage, providers, endpoints, schedules, secrets",
+    "source": "none detected",
+    "outcome": "not applicable",
+    "status": "verified",
+    "next_action": ""
+  }
+]
