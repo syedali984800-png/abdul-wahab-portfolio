@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Hand, Mail } from "lucide-react";
-import { BrandName } from "@/components/brand-name";
 import { LogoOrbit } from "@/components/logo-orbit";
+import { PortfolioMark } from "@/components/portfolio-mark";
 import { ProjectShowcase } from "@/components/project-showcase";
 import { Reveal } from "@/components/reveal";
 import { SiteFooter } from "@/components/site-footer";
@@ -192,8 +192,8 @@ function Index() {
         {/* Logo */}
         <section id="logo" className="scroll-mt-28 px-5 pb-20 sm:pb-28">
           <Reveal className="mx-auto flex max-w-3xl flex-col items-center text-center">
-            <h2 aria-label={`${profile.signature} ${profile.firstName} ${profile.lastName}`}>
-              <BrandName className="text-3xl sm:text-5xl" />
+            <h2 aria-label="My Portfolio" className="text-4xl sm:text-6xl">
+              <PortfolioMark />
             </h2>
           </Reveal>
           <Reveal className="mt-8 sm:mt-10">
