@@ -46,17 +46,17 @@ function Index() {
             {/* The name as in the footer logo, with the signature written above it instead of across it. */}
             <h1
               aria-label={`${profile.signature} ${profile.firstName} ${profile.lastName}`}
-              className="flex flex-col items-center text-[clamp(2.25rem,12.5vw,4rem)] leading-none sm:text-7xl lg:text-[6.5rem]"
+              className="flex flex-col items-center text-[clamp(1.9rem,9.5vw,2.75rem)] leading-none sm:text-6xl lg:text-7xl"
             >
               <span
                 aria-hidden="true"
-                className="animate-sign -mb-[0.12em] -rotate-6 px-[0.2em] font-signature text-[1.5em] leading-[0.9] text-primary"
+                className="animate-sign -mb-[0.1em] -rotate-3 px-[0.2em] font-signature text-[1.25em] leading-[0.9] text-name-light"
               >
                 {profile.signature}
               </span>
               <span
                 aria-hidden="true"
-                className="animate-rise whitespace-nowrap font-display font-extrabold uppercase tracking-tight"
+                className="animate-rise whitespace-nowrap font-display font-bold uppercase tracking-[0.04em]"
                 style={{ animationDelay: "0.3s" }}
               >
                 <span className="text-name-light">{profile.firstName}</span>
