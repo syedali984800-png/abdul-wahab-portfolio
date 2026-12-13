@@ -41,26 +41,32 @@ function Index() {
 
       <main>
         {/* Intro */}
-        <section className="pb-16 pt-32 sm:pb-24 sm:pt-40">
+        <section className="pb-16 pt-32 sm:pb-24 sm:pt-44">
           <div className="mx-auto flex w-full max-w-6xl flex-col items-center px-5 text-center">
-            <p aria-label="My Portfolio" className="text-2xl sm:text-3xl">
-              <PortfolioMark />
-            </p>
-
+            {/* The name as in the footer logo, with the signature written above it instead of across it. */}
             <h1
-              className="animate-rise mt-6 font-serif text-[clamp(3rem,14.5vw,5rem)] font-medium leading-[1.02] tracking-[-0.03em] text-foreground sm:mt-8 sm:text-[5.5rem] lg:text-[7rem]"
-              style={{ animationDelay: "0.32s" }}
+              aria-label={`${profile.signature} ${profile.firstName} ${profile.lastName}`}
+              className="flex flex-col items-center text-[clamp(2.25rem,12.5vw,4rem)] leading-none sm:text-7xl lg:text-[6.5rem]"
             >
-              <span className="block lg:inline">{profile.signature}</span>{" "}
-              <span className="inline-block whitespace-nowrap">
-                <span className="text-sky-gradient pr-[0.06em] italic">{profile.firstName}</span>{" "}
-                {profile.lastName}
+              <span
+                aria-hidden="true"
+                className="animate-sign -mb-[0.12em] -rotate-6 px-[0.2em] font-signature text-[1.5em] leading-[0.9] text-primary"
+              >
+                {profile.signature}
+              </span>
+              <span
+                aria-hidden="true"
+                className="animate-rise whitespace-nowrap font-display font-extrabold uppercase tracking-tight"
+                style={{ animationDelay: "0.3s" }}
+              >
+                <span className="text-name-light">{profile.firstName}</span>
+                <span className="text-foreground">{profile.lastName}</span>
               </span>
             </h1>
           </div>
 
           {/* The three newest websites: each picture opens its live site. */}
-          <div className="animate-rise mt-12 sm:mt-16" style={{ animationDelay: "0.75s" }}>
+          <div className="animate-rise mt-6 lg:-mt-6" style={{ animationDelay: "0.75s" }}>
             <ProjectShowcase items={latest} priority />
           </div>
         </section>

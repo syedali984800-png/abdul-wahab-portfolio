@@ -1,7 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { Send } from "lucide-react";
-import { BrandName } from "@/components/brand-name";
-import { profile } from "@/lib/profile";
+import { PortfolioMark } from "@/components/portfolio-mark";
 
 export function SiteHeader() {
   return (
@@ -15,10 +14,10 @@ export function SiteHeader() {
 
         <Link
           to="/"
-          aria-label={`${profile.signature} ${profile.firstName} ${profile.lastName}, home`}
-          className="rounded-full px-2 py-2 text-[1.35rem] transition-transform duration-300 hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring md:text-[1.6rem]"
+          aria-label="My Portfolio, home"
+          className="rounded-full px-2 py-1 text-[1.35rem] transition-transform duration-300 hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring md:text-2xl"
         >
-          <BrandName />
+          <PortfolioMark />
         </Link>
 
         <Link
