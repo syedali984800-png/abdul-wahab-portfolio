@@ -41,16 +41,16 @@ function Index() {
 
       <main>
         {/* Intro */}
-        <section className="pb-16 pt-32 sm:pb-24 sm:pt-44">
+        <section className="pb-16 pt-28 sm:pb-24 sm:pt-40">
           <div className="mx-auto flex w-full max-w-6xl flex-col items-center px-5 text-center">
             {/* The name as in the footer logo, with the signature written above it instead of across it. */}
             <h1
               aria-label={`${profile.signature} ${profile.firstName} ${profile.lastName}`}
-              className="flex flex-col items-center text-[clamp(1.9rem,9.5vw,2.75rem)] leading-none sm:text-6xl lg:text-7xl"
+              className="flex flex-col items-center text-[clamp(2.2rem,11vw,3.5rem)] leading-none sm:text-7xl lg:text-8xl"
             >
               <span
                 aria-hidden="true"
-                className="animate-sign -mb-[0.1em] -rotate-3 px-[0.2em] font-signature text-[1.25em] leading-[0.9] text-name-light"
+                className="animate-sign silver-ink -mb-[0.02em] -rotate-2 px-[0.2em] font-script text-[0.95em] leading-none"
               >
                 {profile.signature}
               </span>
@@ -66,7 +66,7 @@ function Index() {
           </div>
 
           {/* The three newest websites: each picture opens its live site. */}
-          <div className="animate-rise mt-6 lg:-mt-6" style={{ animationDelay: "0.75s" }}>
+          <div className="animate-rise mt-3 sm:mt-4 lg:-mt-8" style={{ animationDelay: "0.75s" }}>
             <ProjectShowcase items={latest} priority />
           </div>
         </section>

@@ -34,9 +34,11 @@
   --font-display: "Sora", ui-sans-serif, system-ui, sans-serif;
   --font-serif: "Fraunces", "Iowan Old Style", Georgia, serif;
   --font-signature: "Mrs Saint Delafield", "Brush Script MT", cursive;
+  --font-script: "Pinyon Script", "Snell Roundhand", cursive;
   --color-primary-glow: var(--primary-glow);
   --color-primary-deep: var(--primary-deep);
   --color-name-light: var(--name-light);
+  --color-name-silver: var(--name-silver);
   --color-surface-sky: var(--surface-sky);
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
@@ -105,6 +107,7 @@
   --primary-glow: oklch(0.87 0.075 225);
   --primary-deep: oklch(0.56 0.16 250);
   --name-light: oklch(0.79 0.105 230);
+  --name-silver: oklch(0.72 0.022 256);
   --surface-sky: oklch(0.975 0.008 268);
   --secondary: oklch(0.975 0.008 268);
   --secondary-foreground: oklch(0.27 0.075 256);
@@ -224,6 +227,12 @@ body {
 @utility shadow-soft {
   box-shadow: var(--shadow-soft);
 }
+/* The home-page signature: silver-white ink with a fine dark edge so it reads on the light page. */
+@utility silver-ink {
+  color: var(--name-silver);
+  text-shadow: 0 0.015em 0.03em color-mix(in oklab, var(--foreground) 28%, transparent);
+}
+
 @utility signature-ink {
   color: var(--primary-foreground);
   text-shadow:
