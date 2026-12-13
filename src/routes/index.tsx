@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowDown, ArrowRight, ArrowUpRight, Hand, Mail } from "lucide-react";
+import { ArrowRight, Hand, Mail } from "lucide-react";
 import { BrandName } from "@/components/brand-name";
 import { LogoOrbit } from "@/components/logo-orbit";
 import { ProjectShowcase } from "@/components/project-showcase";
@@ -12,14 +12,10 @@ import { projects } from "@/lib/projects";
 
 const title = "Abdul Wahab — Portfolio";
 const description =
-  "Portfolio of Syed Abdul Wahab, a student and web developer open to job opportunities, building fast, clean and modern websites that look great on every screen.";
+  "Portfolio of Syed Abdul Wahab, a student and web developer building fast, clean and modern websites that look great on every screen.";
 
-// Short facts under the intro; the count follows the projects list.
-const facts = [
-  { value: String(projects.length).padStart(2, "0"), label: "Live websites" },
-  { value: "React", label: "Main tool" },
-  { value: "Every", label: "Screen size" },
-];
+// The intro shows the three newest websites: left, middle, right.
+const latest = projects.slice(-3);
 
 // The home route ships no og:image, so serve-time hosting can inject the
 // project's social preview (explicit og:image or latest screenshot).
@@ -45,51 +41,30 @@ function Index() {
 
       <main>
         {/* Intro */}
-        <section className="relative flex min-h-svh flex-col items-center justify-center px-5 pb-16 pt-32 sm:pt-36 lg:pb-12 lg:pt-40">
-          <div aria-hidden="true" className="intro-halo pointer-events-none absolute inset-x-0 top-0 -z-10 h-full" />
-          <div aria-hidden="true" className="intro-rings pointer-events-none absolute left-1/2 top-1/2 -z-10 aspect-square w-[min(150vw,70rem)] -translate-x-1/2 -translate-y-1/2" />
-
-          <div className="relative mx-auto flex w-full max-w-6xl flex-col items-center text-center">
+        <section className="pb-16 pt-32 sm:pb-24 sm:pt-40">
+          <div className="mx-auto flex w-full max-w-6xl flex-col items-center px-5 text-center">
             <p
-              className="animate-rise btn-quiet inline-flex h-9 items-center gap-2.5 whitespace-nowrap rounded-full px-4 text-[0.7rem] font-semibold uppercase tracking-[0.2em] text-foreground sm:text-xs"
+              className="animate-rise inline-flex items-center gap-3 font-signature text-[2.9rem] leading-none text-primary sm:text-7xl"
               style={{ animationDelay: "0.2s" }}
             >
-              <span aria-hidden="true" className="animate-ring size-2 rounded-full bg-primary" />
-              Open to job opportunities
-            </p>
-
-            <p
-              className="animate-rise mt-9 inline-flex items-center gap-3 font-signature text-[2.9rem] leading-none text-primary sm:mt-10 sm:text-7xl"
-              style={{ animationDelay: "0.45s" }}
-            >
-              <Hand aria-hidden="true" className="animate-wave size-7 text-primary-deep sm:size-10" />
-              Hello, I'm
+              <Hand aria-hidden="true" className="size-7 text-primary-deep sm:size-10" />
+              Welcome, I'm
             </p>
 
             <h1
-              className="animate-blur-in mt-2 font-display text-[clamp(2.5rem,12.4vw,4.5rem)] font-extrabold leading-[0.98] tracking-[-0.045em] sm:mt-3 sm:text-[5.25rem] lg:text-[6.5rem] xl:text-[7.5rem]"
-              style={{ animationDelay: "0.6s" }}
+              className="animate-rise mt-2 font-display text-[clamp(2.5rem,12.4vw,4.5rem)] font-extrabold leading-[0.98] tracking-[-0.045em] sm:mt-3 sm:text-[5.25rem] lg:text-[6.5rem]"
+              style={{ animationDelay: "0.32s" }}
             >
               <span className="text-ink-gradient block pb-[0.04em] lg:inline">{profile.signature}</span>{" "}
-              <span className="relative inline-block whitespace-nowrap pb-[0.12em]">
+              <span className="inline-block whitespace-nowrap pb-[0.06em]">
                 <span className="text-sky-gradient">{profile.firstName}</span>{" "}
                 <span className="text-ink-gradient">{profile.lastName}</span>
-                <svg
-                  aria-hidden="true"
-                  viewBox="0 0 300 14"
-                  preserveAspectRatio="none"
-                  fill="none"
-                  className="animate-draw absolute inset-x-0 bottom-0 h-[0.09em] w-full origin-left text-primary"
-                  style={{ animationDelay: "1.3s" }}
-                >
-                  <path d="M3 9C70 2 190 1 297 7" stroke="currentColor" strokeWidth="4" strokeLinecap="round" />
-                </svg>
               </span>
             </h1>
 
             <p
-              className="animate-rise mt-7 inline-flex items-center gap-3 whitespace-nowrap text-[0.7rem] font-semibold uppercase tracking-[0.24em] text-primary-deep min-[380px]:text-xs sm:mt-8 sm:gap-4 sm:text-sm sm:tracking-[0.32em]"
-              style={{ animationDelay: "0.9s" }}
+              className="animate-rise mt-6 inline-flex items-center gap-3 whitespace-nowrap text-[0.7rem] font-semibold uppercase tracking-[0.24em] text-primary-deep min-[380px]:text-xs sm:mt-7 sm:gap-4 sm:text-sm sm:tracking-[0.32em]"
+              style={{ animationDelay: "0.44s" }}
             >
               <span aria-hidden="true" className="bg-sky-gradient h-px w-8 max-[379px]:hidden sm:w-14" />
               {profile.role}
@@ -98,65 +73,17 @@ function Index() {
 
             <p
               className="animate-rise mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-xl sm:leading-relaxed"
-              style={{ animationDelay: "1.02s" }}
+              style={{ animationDelay: "0.56s" }}
             >
-              I design and build fast, clean and modern websites that feel as good on a phone as
-              they do on a big screen. I'm looking for a role where I can contribute to a team,
-              keep learning and grow as a developer.
+              I design and build fast, clean and modern websites that look great on every screen,
+              with clear design and careful attention to detail.
             </p>
-
-            <div
-              className="animate-rise mt-9 flex flex-wrap items-center justify-center gap-3 sm:mt-10 sm:gap-4"
-              style={{ animationDelay: "1.16s" }}
-            >
-              <a
-                href="#contact"
-                className="shine bg-sky-gradient shadow-sky group inline-flex h-13 items-center gap-3 whitespace-nowrap rounded-full pl-6 pr-2 text-[0.95rem] font-semibold text-primary-foreground transition-transform duration-300 hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-deep sm:h-14 sm:pl-7 sm:text-base"
-              >
-                Contact me
-                <span className="grid size-9 place-items-center rounded-full bg-background text-primary-deep sm:size-10">
-                  <ArrowUpRight className="size-4 transition-transform duration-300 group-hover:rotate-45 sm:size-5" />
-                </span>
-              </a>
-              <a
-                href="#work"
-                className="btn-quiet group inline-flex h-13 items-center gap-3 whitespace-nowrap rounded-full pl-6 pr-2 text-[0.95rem] font-semibold text-foreground transition duration-300 hover:-translate-y-0.5 hover:text-primary-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-deep sm:h-14 sm:pl-7 sm:text-base"
-              >
-                See my work
-                <span className="grid size-9 place-items-center rounded-full border border-border text-primary-deep transition duration-300 group-hover:border-primary sm:size-10">
-                  <ArrowDown className="size-4 transition-transform duration-300 group-hover:translate-y-0.5 sm:size-5" />
-                </span>
-              </a>
-            </div>
-
-            <dl
-              className="animate-rise mt-12 grid w-full max-w-3xl grid-cols-3 divide-x divide-border border-y border-border sm:mt-16"
-              style={{ animationDelay: "1.35s" }}
-            >
-              {facts.map(({ value, label }) => (
-                <div key={label} className="flex flex-col-reverse items-center gap-1.5 px-2 py-5 sm:gap-2 sm:py-7">
-                  <dt className="text-[0.6rem] font-semibold uppercase leading-snug tracking-[0.16em] text-muted-foreground sm:text-xs sm:tracking-[0.24em]">
-                    {label}
-                  </dt>
-                  <dd className="text-ink-gradient font-display text-xl font-extrabold leading-none tracking-tight sm:text-4xl">
-                    {value}
-                  </dd>
-                </div>
-              ))}
-            </dl>
           </div>
 
-          <a
-            href="#about"
-            aria-label="Scroll down"
-            className="animate-rise group mt-12 hidden flex-col items-center gap-2 text-[0.7rem] font-semibold uppercase tracking-[0.3em] text-muted-foreground transition-colors duration-300 hover:text-primary-deep lg:flex"
-            style={{ animationDelay: "1.9s" }}
-          >
-            Scroll
-            <span className="flex h-9 w-5 justify-center rounded-full border border-border pt-1.5 transition-colors duration-300 group-hover:border-primary">
-              <span className="animate-scroll-dot bg-sky-gradient h-1.5 w-1 rounded-full" />
-            </span>
-          </a>
+          {/* The three newest websites: each picture opens its live site. */}
+          <div className="animate-rise mt-12 sm:mt-16" style={{ animationDelay: "0.75s" }}>
+            <ProjectShowcase items={latest} priority />
+          </div>
         </section>
 
         {/* About */}
