@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { Send } from "lucide-react";
+import { PortfolioMark } from "@/components/portfolio-mark";
 
 export function SiteHeader() {
   return (
@@ -14,11 +15,9 @@ export function SiteHeader() {
         <Link
           to="/"
           aria-label="My Portfolio, home"
-          className="group inline-flex items-center gap-2.5 rounded-full px-3 py-2 font-display text-[0.7rem] font-semibold uppercase leading-none tracking-[0.32em] text-muted-foreground transition-colors duration-300 hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring md:text-xs"
+          className="rounded-full px-2 py-1 text-[1.35rem] transition-transform duration-300 hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring md:text-2xl"
         >
-          <span aria-hidden="true" className="bg-sky-gradient block h-px w-5 rounded-full transition-all duration-300 group-hover:w-7" />
-          <span>My Portfolio</span>
-          <span aria-hidden="true" className="bg-sky-gradient block h-px w-5 rounded-full transition-all duration-300 group-hover:w-7" />
+          <PortfolioMark />
         </Link>
 
         <Link

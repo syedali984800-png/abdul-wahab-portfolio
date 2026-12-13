@@ -45,26 +45,6 @@ function Index() {
             </div>
 
             <div className="flex min-w-0 flex-col items-center text-center lg:items-start lg:text-left">
-              <h1 className="mb-9 flex items-center justify-center gap-2 font-display text-[clamp(2.25rem,12.5vw,3rem)] font-extrabold leading-none tracking-tight sm:gap-4 sm:text-7xl lg:mb-10 lg:justify-start lg:text-6xl xl:text-7xl">
-                <span className="animate-rise" style={{ animationDelay: "0.1s" }}>
-                  <span className="shine bg-sky-gradient shadow-sky inline-block -rotate-6 rounded-[0.3em] px-[0.4em] pb-[0.1em] pt-[0.22em] font-signature text-[0.95em] font-normal leading-[0.8] tracking-normal text-primary-foreground">
-                    My
-                  </span>
-                </span>
-                <span className="animate-blur-in relative pb-[0.14em]" style={{ animationDelay: "0.3s" }}>
-                  <span className="text-ink-gradient">Portfolio</span>
-                  <svg
-                    aria-hidden="true"
-                    viewBox="0 0 300 14"
-                    preserveAspectRatio="none"
-                    fill="none"
-                    className="animate-draw absolute inset-x-0 bottom-0 h-[0.13em] w-full origin-left text-primary"
-                    style={{ animationDelay: "1s" }}
-                  >
-                    <path d="M3 9C70 2 190 1 297 7" stroke="currentColor" strokeWidth="4" strokeLinecap="round" />
-                  </svg>
-                </span>
-              </h1>
               <div className="flex w-full max-w-xl flex-col items-center lg:items-start">
                   <p
                     className="animate-rise inline-flex items-center gap-3 font-signature text-[2.6rem] leading-none text-primary sm:text-6xl"
@@ -73,14 +53,14 @@ function Index() {
                     <Hand aria-hidden="true" className="animate-wave size-7 text-primary-deep sm:size-9" />
                     Hello, I'm
                   </p>
-                  <p
+                  <h1
                     className="animate-blur-in mt-3 whitespace-nowrap font-display text-[clamp(1.5rem,8.2vw,2.75rem)] font-extrabold leading-[1.05] tracking-tight sm:text-5xl lg:text-[2.6rem] xl:text-5xl"
                     style={{ animationDelay: "0.85s" }}
                   >
                     <span className="text-ink-gradient">{profile.signature}</span>{" "}
                     <span className="text-sky-gradient">{profile.firstName}</span>{" "}
                     <span className="text-ink-gradient">{profile.lastName}</span>
-                  </p>
+                  </h1>
                   <p
                     className="animate-rise mt-5 inline-flex items-center gap-3 whitespace-nowrap text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-primary-deep min-[380px]:text-xs min-[380px]:tracking-[0.22em] sm:text-sm"
                     style={{ animationDelay: "1s" }}
