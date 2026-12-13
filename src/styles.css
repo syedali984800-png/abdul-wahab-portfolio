@@ -226,14 +226,9 @@ body {
 }
 @utility signature-ink {
   color: var(--primary-foreground);
-  /* Thin white strokes with a crisp dark edge and no wide glow, so the script reads on any colour
-     without hiding the letters of the name under it. */
   text-shadow:
-    0.008em 0 0 var(--primary-foreground),
-    -0.008em 0 0 var(--primary-foreground),
-    0 0 0.025em var(--foreground),
-    0 0 0.025em var(--foreground),
-    0 0.02em 0.05em color-mix(in oklab, var(--foreground) 55%, transparent);
+    0 0.02em 0.04em color-mix(in oklab, var(--foreground) 55%, transparent),
+    0 0 0.35em color-mix(in oklab, var(--primary-deep) 60%, transparent);
 }
 @utility animate-sign {
   animation: sign-write 1.8s cubic-bezier(0.65, 0, 0.35, 1) 0.4s both;
@@ -458,11 +453,11 @@ body {
 
 @keyframes sign-write {
   from {
-    clip-path: inset(-60% 100% -60% -30%);
+    clip-path: inset(-20% 100% -20% 0);
     opacity: 0.2;
   }
   to {
-    clip-path: inset(-60% -30% -60% -30%);
+    clip-path: inset(-20% -5% -20% 0);
     opacity: 1;
   }
 }

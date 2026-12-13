@@ -43,13 +43,8 @@ function Index() {
         {/* Intro */}
         <section className="pb-16 pt-32 sm:pb-24 sm:pt-40">
           <div className="mx-auto flex w-full max-w-6xl flex-col items-center px-5 text-center">
-            <p
-              className="animate-rise inline-flex items-center gap-3 whitespace-nowrap text-xs font-semibold uppercase tracking-[0.34em] text-primary-deep sm:gap-4 sm:text-sm sm:tracking-[0.42em]"
-              style={{ animationDelay: "0.2s" }}
-            >
-              <span aria-hidden="true" className="bg-sky-gradient h-px w-8 sm:w-14" />
-              Welcome, I'm
-              <span aria-hidden="true" className="bg-sky-gradient h-px w-8 sm:w-14" />
+            <p aria-label="My Portfolio" className="text-2xl sm:text-3xl">
+              <PortfolioMark />
             </p>
 
             <h1
